@@ -15,7 +15,7 @@
   const items = cards.map(function (card) {
     const img = card.querySelector('.work-thumb img');
     return {
-      src: img ? img.getAttribute('src') : '',
+      src: img ? (img.getAttribute('data-full') || img.getAttribute('src')) : '',
       alt: img ? img.getAttribute('alt') : '',
       title: card.querySelector('.work-info h3').textContent.trim(),
       meta: card.querySelector('.work-info p').textContent.trim()

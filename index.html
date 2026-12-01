@@ -223,5 +223,19 @@
     </div>
   </footer>
 
+  <!-- 图片灯箱：点击作品图全屏查看 -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="作品大图查看">
+    <div class="lightbox-backdrop" data-close></div>
+    <button class="lightbox-close" data-close aria-label="关闭">×</button>
+    <button class="lightbox-nav lightbox-prev" aria-label="上一张">‹</button>
+    <figure class="lightbox-figure">
+      <img class="lightbox-img" src="" alt="" />
+      <figcaption class="lightbox-caption"></figcaption>
+    </figure>
+    <button class="lightbox-nav lightbox-next" aria-label="下一张">›</button>
+    <div class="lightbox-counter"></div>
+  </div>
+
+  <script src="lightbox.js"></script>
 </body>
 </html>

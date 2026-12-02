@@ -12,14 +12,16 @@
   const prevBtn = lightbox.querySelector('.lightbox-prev');
   const nextBtn = lightbox.querySelector('.lightbox-next');
 
-  // 收集可放大的图片：gallery 缩略图 + 详情页大图（动态渲染时重新收集）
+  // 收集可放大的图片：所有 data-full 图 + 详情页大图（动态渲染时重新收集）
   function collectItems() {
-    const galleryImgs = Array.from(document.querySelectorAll('.work-thumb img[data-full]'));
-    const zoomImgs = Array.from(document.querySelectorAll('img.zoomable'));
-    return galleryImgs.concat(zoomImgs).map(function (img) {
+    const all = Array.from(document.querySelectorAll('img[data-full], img.zoomable'));
+    const unique = all.filter(function (img, i) { return all.indexOf(img) === i; });
+    return unique.map(function (img) {
       const card = img.closest('.work-card');
+      const fig = img.closest('figure');
       const title = img.getAttribute('data-cap')
         || (card && card.querySelector('.work-info h3') ? card.querySelector('.work-info h3').textContent.trim() : '')
+        || (fig && fig.querySelector('figcaption') ? fig.querySelector('figcaption').textContent.trim() : '')
         || img.getAttribute('alt') || '';
       const meta = card && card.querySelector('.work-info p') ? card.querySelector('.work-info p').textContent.trim() : '';
       return {
@@ -71,7 +73,7 @@
 
   // 事件委托：点击可放大的图片打开（兼容动态渲染的详情页大图）
   document.addEventListener('click', function (e) {
-    const img = e.target.closest('.work-thumb img[data-full], img.zoomable');
+    const img = e.target.closest('img[data-full], img.zoomable');
     if (!img) return;
     // 首页作品卡片点击进入详情，不放大大图；只有详情页大图才放大
     if (img.closest('.work-cover')) return;

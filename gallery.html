@@ -1,1019 +1,555 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>完整作品集 · 江阳</title>
-  <meta name="description" content="江阳完整作品集，共95页，涵盖移动端、WEB端、C4D创意、插画等设计作品" />
-  <link rel="stylesheet" href="style.css" />
-  <style>
-    .gallery-head { padding: 72px 0 8px; }
-    .gallery-back { color: var(--gray); font-size: 14px; text-decoration: none; }
-    .gallery-back:hover { color: var(--accent); }
-    .gallery-title { font-size: clamp(28px, 4vw, 40px); margin: 16px 0 8px; }
-    .gallery-sub { color: var(--gray); font-size: 16px; }
-    .gallery-tip { color: var(--accent); font-size: 14px; margin: 4px 0 0; }
-    .works-grid { grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>早期完整作品集 · 江阳</title>
+<meta name="description" content="江阳早期完整作品集，共95页，涵盖移动端、WEB端、C4D创意、插画等设计作品">
+<link rel="stylesheet" href="style.css">
+<style>
+  .gallery-head { padding: 64px 0 40px; text-align: center; }
+  .gallery-back { display:inline-block; color: var(--ink-3); font-size: 14px; margin-bottom: 20px; }
+  .gallery-back:hover { color: var(--accent); }
+  .gallery-title { font-size: clamp(30px, 5vw, 46px); font-weight: 900; margin: 8px 0 12px; }
+  .gallery-sub { color: var(--ink-2); font-size: 16px; }
+  .gallery-tip { color: var(--accent); font-size: 14px; margin-top: 8px; }
+  .feed { max-width: 960px; margin: 0 auto; padding: 0 24px 80px; }
+  .feed-item {
+    margin: 0 0 40px; background: #fff; border: 1px solid var(--line);
+    border-radius: var(--radius); overflow: hidden;
+    box-shadow: 0 8px 30px rgba(31,41,55,.06);
+  }
+  .feed-img { background: var(--bg-soft); }
+  .feed-img img { width: 100%; height: auto; display: block; cursor: zoom-in; }
+  .feed-item figcaption {
+    text-align: center; font-size: 13px; color: var(--ink-3);
+    padding: 14px 0; border-top: 1px solid var(--line); letter-spacing: 1px;
+  }
+  @media (max-width: 640px) {
+    .gallery-head { padding: 44px 0 28px; }
+    .feed { padding: 0 12px 48px; }
+    .feed-item { margin-bottom: 24px; border-radius: 12px; }
+  }
+</style>
 </head>
 <body>
 
-  <header class="nav">
-    <div class="container nav-inner">
-      <a href="index.html" class="logo">江阳作品集<span>.</span></a>
-      <nav class="nav-links">
-        <a href="index.html#works">精选</a>
-        <a href="index.html#about">关于</a>
-        <a href="index.html#contact">联系</a>
-      </nav>
-    </div>
-  </header>
-
-  <section class="gallery-head">
-    <div class="container">
-      <a href="index.html" class="gallery-back">← 返回首页</a>
-      <h1 class="gallery-title">完整作品集</h1>
-      <p class="gallery-sub">共 95 页 · 涵盖移动端、WEB 端、C4D 创意、插画与其他设计</p>
-      <p class="gallery-tip">点击任意作品可全屏查看大图，支持左右切换与键盘方向键</p>
-    </div>
-  </section>
-
-  <section class="works">
-    <div class="container">
-      <div class="works-grid">
-
-        <article class="work-card">
-          <div class="work-thumb">
-            <img src="slides/thumbs/slide001.jpg" data-full="slides/slide001.jpg" alt="作品集第 1 页" loading="lazy" />
-          </div>
-          <div class="work-info">
-            <h3>第 1 页</h3>
-            <p>移动端 · WEB端 · C4D创意 · 插画 · 其他</p>
-          </div>
-        </article>
-
-        <article class="work-card">
-          <div class="work-thumb">
-            <img src="slides/thumbs/slide002.jpg" data-full="slides/slide002.jpg" alt="作品集第 2 页" loading="lazy" />
-          </div>
-          <div class="work-info">
-            <h3>第 2 页</h3>
-            <p>移动端 · WEB端 · C4D创意 · 插画 · 其他</p>
-          </div>
-        </article>
-
-        <article class="work-card">
-          <div class="work-thumb">
-            <img src="slides/thumbs/slide003.jpg" data-full="slides/slide003.jpg" alt="作品集第 3 页" loading="lazy" />
-          </div>
-          <div class="work-info">
-            <h3>第 3 页</h3>
-            <p>移动端 · WEB端 · C4D创意 · 插画 · 其他</p>
-          </div>
-        </article>
-
-        <article class="work-card">
-          <div class="work-thumb">
-            <img src="slides/thumbs/slide004.jpg" data-full="slides/slide004.jpg" alt="作品集第 4 页" loading="lazy" />
-          </div>
-          <div class="work-info">
-            <h3>第 4 页</h3>
-            <p>移动端 · WEB端 · C4D创意 · 插画 · 其他</p>
-          </div>
-        </article>
-
-        <article class="work-card">
-          <div class="work-thumb">
-            <img src="slides/thumbs/slide005.jpg" data-full="slides/slide005.jpg" alt="作品集第 5 页" loading="lazy" />
-          </div>
-          <div class="work-info">
-            <h3>第 5 页</h3>
-            <p>移动端 · WEB端 · C4D创意 · 插画 · 其他</p>
-          </div>
-        </article>
-
-        <article class="work-card">
-          <div class="work-thumb">
-            <img src="slides/thumbs/slide006.jpg" data-full="slides/slide006.jpg" alt="作品集第 6 页" loading="lazy" />
-          </div>
-          <div class="work-info">
-            <h3>第 6 页</h3>
-            <p>移动端 · WEB端 · C4D创意 · 插画 · 其他</p>
-          </div>
-        </article>
-
-        <article class="work-card">
-          <div class="work-thumb">
-            <img src="slides/thumbs/slide007.jpg" data-full="slides/slide007.jpg" alt="作品集第 7 页" loading="lazy" />
-          </div>
-          <div class="work-info">
-            <h3>第 7 页</h3>
-            <p>移动端 · WEB端 · C4D创意 · 插画 · 其他</p>
-          </div>
-        </article>
-
-        <article class="work-card">
-          <div class="work-thumb">
-            <img src="slides/thumbs/slide008.jpg" data-full="slides/slide008.jpg" alt="作品集第 8 页" loading="lazy" />
-          </div>
-          <div class="work-info">
-            <h3>第 8 页</h3>
-            <p>移动端 · WEB端 · C4D创意 · 插画 · 其他</p>
-          </div>
-        </article>
-
-        <article class="work-card">
-          <div class="work-thumb">
-            <img src="slides/thumbs/slide009.jpg" data-full="slides/slide009.jpg" alt="作品集第 9 页" loading="lazy" />
-          </div>
-          <div class="work-info">
-            <h3>第 9 页</h3>
-            <p>移动端 · WEB端 · C4D创意 · 插画 · 其他</p>
-          </div>
-        </article>
-
-        <article class="work-card">
-          <div class="work-thumb">
-            <img src="slides/thumbs/slide010.jpg" data-full="slides/slide010.jpg" alt="作品集第 10 页" loading="lazy" />
-          </div>
-          <div class="work-info">
-            <h3>第 10 页</h3>
-            <p>移动端 · WEB端 · C4D创意 · 插画 · 其他</p>
-          </div>
-        </article>
-
-        <article class="work-card">
-          <div class="work-thumb">
-            <img src="slides/thumbs/slide011.jpg" data-full="slides/slide011.jpg" alt="作品集第 11 页" loading="lazy" />
-          </div>
-          <div class="work-info">
-            <h3>第 11 页</h3>
-            <p>移动端 · WEB端 · C4D创意 · 插画 · 其他</p>
-          </div>
-        </article>
-
-        <article class="work-card">
-          <div class="work-thumb">
-            <img src="slides/thumbs/slide012.jpg" data-full="slides/slide012.jpg" alt="作品集第 12 页" loading="lazy" />
-          </div>
-          <div class="work-info">
-            <h3>第 12 页</h3>
-            <p>移动端 · WEB端 · C4D创意 · 插画 · 其他</p>
-          </div>
-        </article>
-
-        <article class="work-card">
-          <div class="work-thumb">
-            <img src="slides/thumbs/slide013.jpg" data-full="slides/slide013.jpg" alt="作品集第 13 页" loading="lazy" />
-          </div>
-          <div class="work-info">
-            <h3>第 13 页</h3>
-            <p>移动端 · WEB端 · C4D创意 · 插画 · 其他</p>
-          </div>
-        </article>
-
-        <article class="work-card">
-          <div class="work-thumb">
-            <img src="slides/thumbs/slide014.jpg" data-full="slides/slide014.jpg" alt="作品集第 14 页" loading="lazy" />
-          </div>
-          <div class="work-info">
-            <h3>第 14 页</h3>
-            <p>移动端 · WEB端 · C4D创意 · 插画 · 其他</p>
-          </div>
-        </article>
-
-        <article class="work-card">
-          <div class="work-thumb">
-            <img src="slides/thumbs/slide015.jpg" data-full="slides/slide015.jpg" alt="作品集第 15 页" loading="lazy" />
-          </div>
-          <div class="work-info">
-            <h3>第 15 页</h3>
-            <p>移动端 · WEB端 · C4D创意 · 插画 · 其他</p>
-          </div>
-        </article>
-
-        <article class="work-card">
-          <div class="work-thumb">
-            <img src="slides/thumbs/slide016.jpg" data-full="slides/slide016.jpg" alt="作品集第 16 页" loading="lazy" />
-          </div>
-          <div class="work-info">
-            <h3>第 16 页</h3>
-            <p>移动端 · WEB端 · C4D创意 · 插画 · 其他</p>
-          </div>
-        </article>
-
-        <article class="work-card">
-          <div class="work-thumb">
-            <img src="slides/thumbs/slide017.jpg" data-full="slides/slide017.jpg" alt="作品集第 17 页" loading="lazy" />
-          </div>
-          <div class="work-info">
-            <h3>第 17 页</h3>
-            <p>移动端 · WEB端 · C4D创意 · 插画 · 其他</p>
-          </div>
-        </article>
-
-        <article class="work-card">
-          <div class="work-thumb">
-            <img src="slides/thumbs/slide018.jpg" data-full="slides/slide018.jpg" alt="作品集第 18 页" loading="lazy" />
-          </div>
-          <div class="work-info">
-            <h3>第 18 页</h3>
-            <p>移动端 · WEB端 · C4D创意 · 插画 · 其他</p>
-          </div>
-        </article>
-
-        <article class="work-card">
-          <div class="work-thumb">
-            <img src="slides/thumbs/slide019.jpg" data-full="slides/slide019.jpg" alt="作品集第 19 页" loading="lazy" />
-          </div>
-          <div class="work-info">
-            <h3>第 19 页</h3>
-            <p>移动端 · WEB端 · C4D创意 · 插画 · 其他</p>
-          </div>
-        </article>
-
-        <article class="work-card">
-          <div class="work-thumb">
-            <img src="slides/thumbs/slide020.jpg" data-full="slides/slide020.jpg" alt="作品集第 20 页" loading="lazy" />
-          </div>
-          <div class="work-info">
-            <h3>第 20 页</h3>
-            <p>移动端 · WEB端 · C4D创意 · 插画 · 其他</p>
-          </div>
-        </article>
-
-        <article class="work-card">
-          <div class="work-thumb">
-            <img src="slides/thumbs/slide021.jpg" data-full="slides/slide021.jpg" alt="作品集第 21 页" loading="lazy" />
-          </div>
-          <div class="work-info">
-            <h3>第 21 页</h3>
-            <p>移动端 · WEB端 · C4D创意 · 插画 · 其他</p>
-          </div>
-        </article>
-
-        <article class="work-card">
-          <div class="work-thumb">
-            <img src="slides/thumbs/slide022.jpg" data-full="slides/slide022.jpg" alt="作品集第 22 页" loading="lazy" />
-          </div>
-          <div class="work-info">
-            <h3>第 22 页</h3>
-            <p>移动端 · WEB端 · C4D创意 · 插画 · 其他</p>
-          </div>
-        </article>
-
-        <article class="work-card">
-          <div class="work-thumb">
-            <img src="slides/thumbs/slide023.jpg" data-full="slides/slide023.jpg" alt="作品集第 23 页" loading="lazy" />
-          </div>
-          <div class="work-info">
-            <h3>第 23 页</h3>
-            <p>移动端 · WEB端 · C4D创意 · 插画 · 其他</p>
-          </div>
-        </article>
-
-        <article class="work-card">
-          <div class="work-thumb">
-            <img src="slides/thumbs/slide024.jpg" data-full="slides/slide024.jpg" alt="作品集第 24 页" loading="lazy" />
-          </div>
-          <div class="work-info">
-            <h3>第 24 页</h3>
-            <p>移动端 · WEB端 · C4D创意 · 插画 · 其他</p>
-          </div>
-        </article>
-
-        <article class="work-card">
-          <div class="work-thumb">
-            <img src="slides/thumbs/slide025.jpg" data-full="slides/slide025.jpg" alt="作品集第 25 页" loading="lazy" />
-          </div>
-          <div class="work-info">
-            <h3>第 25 页</h3>
-            <p>移动端 · WEB端 · C4D创意 · 插画 · 其他</p>
-          </div>
-        </article>
-
-        <article class="work-card">
-          <div class="work-thumb">
-            <img src="slides/thumbs/slide026.jpg" data-full="slides/slide026.jpg" alt="作品集第 26 页" loading="lazy" />
-          </div>
-          <div class="work-info">
-            <h3>第 26 页</h3>
-            <p>移动端 · WEB端 · C4D创意 · 插画 · 其他</p>
-          </div>
-        </article>
-
-        <article class="work-card">
-          <div class="work-thumb">
-            <img src="slides/thumbs/slide027.jpg" data-full="slides/slide027.jpg" alt="作品集第 27 页" loading="lazy" />
-          </div>
-          <div class="work-info">
-            <h3>第 27 页</h3>
-            <p>移动端 · WEB端 · C4D创意 · 插画 · 其他</p>
-          </div>
-        </article>
-
-        <article class="work-card">
-          <div class="work-thumb">
-            <img src="slides/thumbs/slide028.jpg" data-full="slides/slide028.jpg" alt="作品集第 28 页" loading="lazy" />
-          </div>
-          <div class="work-info">
-            <h3>第 28 页</h3>
-            <p>移动端 · WEB端 · C4D创意 · 插画 · 其他</p>
-          </div>
-        </article>
-
-        <article class="work-card">
-          <div class="work-thumb">
-            <img src="slides/thumbs/slide029.jpg" data-full="slides/slide029.jpg" alt="作品集第 29 页" loading="lazy" />
-          </div>
-          <div class="work-info">
-            <h3>第 29 页</h3>
-            <p>移动端 · WEB端 · C4D创意 · 插画 · 其他</p>
-          </div>
-        </article>
-
-        <article class="work-card">
-          <div class="work-thumb">
-            <img src="slides/thumbs/slide030.jpg" data-full="slides/slide030.jpg" alt="作品集第 30 页" loading="lazy" />
-          </div>
-          <div class="work-info">
-            <h3>第 30 页</h3>
-            <p>移动端 · WEB端 · C4D创意 · 插画 · 其他</p>
-          </div>
-        </article>
-
-        <article class="work-card">
-          <div class="work-thumb">
-            <img src="slides/thumbs/slide031.jpg" data-full="slides/slide031.jpg" alt="作品集第 31 页" loading="lazy" />
-          </div>
-          <div class="work-info">
-            <h3>第 31 页</h3>
-            <p>移动端 · WEB端 · C4D创意 · 插画 · 其他</p>
-          </div>
-        </article>
-
-        <article class="work-card">
-          <div class="work-thumb">
-            <img src="slides/thumbs/slide032.jpg" data-full="slides/slide032.jpg" alt="作品集第 32 页" loading="lazy" />
-          </div>
-          <div class="work-info">
-            <h3>第 32 页</h3>
-            <p>移动端 · WEB端 · C4D创意 · 插画 · 其他</p>
-          </div>
-        </article>
-
-        <article class="work-card">
-          <div class="work-thumb">
-            <img src="slides/thumbs/slide033.jpg" data-full="slides/slide033.jpg" alt="作品集第 33 页" loading="lazy" />
-          </div>
-          <div class="work-info">
-            <h3>第 33 页</h3>
-            <p>移动端 · WEB端 · C4D创意 · 插画 · 其他</p>
-          </div>
-        </article>
-
-        <article class="work-card">
-          <div class="work-thumb">
-            <img src="slides/thumbs/slide034.jpg" data-full="slides/slide034.jpg" alt="作品集第 34 页" loading="lazy" />
-          </div>
-          <div class="work-info">
-            <h3>第 34 页</h3>
-            <p>移动端 · WEB端 · C4D创意 · 插画 · 其他</p>
-          </div>
-        </article>
-
-        <article class="work-card">
-          <div class="work-thumb">
-            <img src="slides/thumbs/slide035.jpg" data-full="slides/slide035.jpg" alt="作品集第 35 页" loading="lazy" />
-          </div>
-          <div class="work-info">
-            <h3>第 35 页</h3>
-            <p>移动端 · WEB端 · C4D创意 · 插画 · 其他</p>
-          </div>
-        </article>
-
-        <article class="work-card">
-          <div class="work-thumb">
-            <img src="slides/thumbs/slide036.jpg" data-full="slides/slide036.jpg" alt="作品集第 36 页" loading="lazy" />
-          </div>
-          <div class="work-info">
-            <h3>第 36 页</h3>
-            <p>移动端 · WEB端 · C4D创意 · 插画 · 其他</p>
-          </div>
-        </article>
-
-        <article class="work-card">
-          <div class="work-thumb">
-            <img src="slides/thumbs/slide037.jpg" data-full="slides/slide037.jpg" alt="作品集第 37 页" loading="lazy" />
-          </div>
-          <div class="work-info">
-            <h3>第 37 页</h3>
-            <p>移动端 · WEB端 · C4D创意 · 插画 · 其他</p>
-          </div>
-        </article>
-
-        <article class="work-card">
-          <div class="work-thumb">
-            <img src="slides/thumbs/slide038.jpg" data-full="slides/slide038.jpg" alt="作品集第 38 页" loading="lazy" />
-          </div>
-          <div class="work-info">
-            <h3>第 38 页</h3>
-            <p>移动端 · WEB端 · C4D创意 · 插画 · 其他</p>
-          </div>
-        </article>
-
-        <article class="work-card">
-          <div class="work-thumb">
-            <img src="slides/thumbs/slide039.jpg" data-full="slides/slide039.jpg" alt="作品集第 39 页" loading="lazy" />
-          </div>
-          <div class="work-info">
-            <h3>第 39 页</h3>
-            <p>移动端 · WEB端 · C4D创意 · 插画 · 其他</p>
-          </div>
-        </article>
-
-        <article class="work-card">
-          <div class="work-thumb">
-            <img src="slides/thumbs/slide040.jpg" data-full="slides/slide040.jpg" alt="作品集第 40 页" loading="lazy" />
-          </div>
-          <div class="work-info">
-            <h3>第 40 页</h3>
-            <p>移动端 · WEB端 · C4D创意 · 插画 · 其他</p>
-          </div>
-        </article>
-
-        <article class="work-card">
-          <div class="work-thumb">
-            <img src="slides/thumbs/slide041.jpg" data-full="slides/slide041.jpg" alt="作品集第 41 页" loading="lazy" />
-          </div>
-          <div class="work-info">
-            <h3>第 41 页</h3>
-            <p>移动端 · WEB端 · C4D创意 · 插画 · 其他</p>
-          </div>
-        </article>
-
-        <article class="work-card">
-          <div class="work-thumb">
-            <img src="slides/thumbs/slide042.jpg" data-full="slides/slide042.jpg" alt="作品集第 42 页" loading="lazy" />
-          </div>
-          <div class="work-info">
-            <h3>第 42 页</h3>
-            <p>移动端 · WEB端 · C4D创意 · 插画 · 其他</p>
-          </div>
-        </article>
-
-        <article class="work-card">
-          <div class="work-thumb">
-            <img src="slides/thumbs/slide043.jpg" data-full="slides/slide043.jpg" alt="作品集第 43 页" loading="lazy" />
-          </div>
-          <div class="work-info">
-            <h3>第 43 页</h3>
-            <p>移动端 · WEB端 · C4D创意 · 插画 · 其他</p>
-          </div>
-        </article>
-
-        <article class="work-card">
-          <div class="work-thumb">
-            <img src="slides/thumbs/slide044.jpg" data-full="slides/slide044.jpg" alt="作品集第 44 页" loading="lazy" />
-          </div>
-          <div class="work-info">
-            <h3>第 44 页</h3>
-            <p>移动端 · WEB端 · C4D创意 · 插画 · 其他</p>
-          </div>
-        </article>
-
-        <article class="work-card">
-          <div class="work-thumb">
-            <img src="slides/thumbs/slide045.jpg" data-full="slides/slide045.jpg" alt="作品集第 45 页" loading="lazy" />
-          </div>
-          <div class="work-info">
-            <h3>第 45 页</h3>
-            <p>移动端 · WEB端 · C4D创意 · 插画 · 其他</p>
-          </div>
-        </article>
-
-        <article class="work-card">
-          <div class="work-thumb">
-            <img src="slides/thumbs/slide046.jpg" data-full="slides/slide046.jpg" alt="作品集第 46 页" loading="lazy" />
-          </div>
-          <div class="work-info">
-            <h3>第 46 页</h3>
-            <p>移动端 · WEB端 · C4D创意 · 插画 · 其他</p>
-          </div>
-        </article>
-
-        <article class="work-card">
-          <div class="work-thumb">
-            <img src="slides/thumbs/slide047.jpg" data-full="slides/slide047.jpg" alt="作品集第 47 页" loading="lazy" />
-          </div>
-          <div class="work-info">
-            <h3>第 47 页</h3>
-            <p>移动端 · WEB端 · C4D创意 · 插画 · 其他</p>
-          </div>
-        </article>
-
-        <article class="work-card">
-          <div class="work-thumb">
-            <img src="slides/thumbs/slide048.jpg" data-full="slides/slide048.jpg" alt="作品集第 48 页" loading="lazy" />
-          </div>
-          <div class="work-info">
-            <h3>第 48 页</h3>
-            <p>移动端 · WEB端 · C4D创意 · 插画 · 其他</p>
-          </div>
-        </article>
-
-        <article class="work-card">
-          <div class="work-thumb">
-            <img src="slides/thumbs/slide049.jpg" data-full="slides/slide049.jpg" alt="作品集第 49 页" loading="lazy" />
-          </div>
-          <div class="work-info">
-            <h3>第 49 页</h3>
-            <p>移动端 · WEB端 · C4D创意 · 插画 · 其他</p>
-          </div>
-        </article>
-
-        <article class="work-card">
-          <div class="work-thumb">
-            <img src="slides/thumbs/slide050.jpg" data-full="slides/slide050.jpg" alt="作品集第 50 页" loading="lazy" />
-          </div>
-          <div class="work-info">
-            <h3>第 50 页</h3>
-            <p>移动端 · WEB端 · C4D创意 · 插画 · 其他</p>
-          </div>
-        </article>
-
-        <article class="work-card">
-          <div class="work-thumb">
-            <img src="slides/thumbs/slide051.jpg" data-full="slides/slide051.jpg" alt="作品集第 51 页" loading="lazy" />
-          </div>
-          <div class="work-info">
-            <h3>第 51 页</h3>
-            <p>移动端 · WEB端 · C4D创意 · 插画 · 其他</p>
-          </div>
-        </article>
-
-        <article class="work-card">
-          <div class="work-thumb">
-            <img src="slides/thumbs/slide052.jpg" data-full="slides/slide052.jpg" alt="作品集第 52 页" loading="lazy" />
-          </div>
-          <div class="work-info">
-            <h3>第 52 页</h3>
-            <p>移动端 · WEB端 · C4D创意 · 插画 · 其他</p>
-          </div>
-        </article>
-
-        <article class="work-card">
-          <div class="work-thumb">
-            <img src="slides/thumbs/slide053.jpg" data-full="slides/slide053.jpg" alt="作品集第 53 页" loading="lazy" />
-          </div>
-          <div class="work-info">
-            <h3>第 53 页</h3>
-            <p>移动端 · WEB端 · C4D创意 · 插画 · 其他</p>
-          </div>
-        </article>
-
-        <article class="work-card">
-          <div class="work-thumb">
-            <img src="slides/thumbs/slide054.jpg" data-full="slides/slide054.jpg" alt="作品集第 54 页" loading="lazy" />
-          </div>
-          <div class="work-info">
-            <h3>第 54 页</h3>
-            <p>移动端 · WEB端 · C4D创意 · 插画 · 其他</p>
-          </div>
-        </article>
-
-        <article class="work-card">
-          <div class="work-thumb">
-            <img src="slides/thumbs/slide055.jpg" data-full="slides/slide055.jpg" alt="作品集第 55 页" loading="lazy" />
-          </div>
-          <div class="work-info">
-            <h3>第 55 页</h3>
-            <p>移动端 · WEB端 · C4D创意 · 插画 · 其他</p>
-          </div>
-        </article>
-
-        <article class="work-card">
-          <div class="work-thumb">
-            <img src="slides/thumbs/slide056.jpg" data-full="slides/slide056.jpg" alt="作品集第 56 页" loading="lazy" />
-          </div>
-          <div class="work-info">
-            <h3>第 56 页</h3>
-            <p>移动端 · WEB端 · C4D创意 · 插画 · 其他</p>
-          </div>
-        </article>
-
-        <article class="work-card">
-          <div class="work-thumb">
-            <img src="slides/thumbs/slide057.jpg" data-full="slides/slide057.jpg" alt="作品集第 57 页" loading="lazy" />
-          </div>
-          <div class="work-info">
-            <h3>第 57 页</h3>
-            <p>移动端 · WEB端 · C4D创意 · 插画 · 其他</p>
-          </div>
-        </article>
-
-        <article class="work-card">
-          <div class="work-thumb">
-            <img src="slides/thumbs/slide058.jpg" data-full="slides/slide058.jpg" alt="作品集第 58 页" loading="lazy" />
-          </div>
-          <div class="work-info">
-            <h3>第 58 页</h3>
-            <p>移动端 · WEB端 · C4D创意 · 插画 · 其他</p>
-          </div>
-        </article>
-
-        <article class="work-card">
-          <div class="work-thumb">
-            <img src="slides/thumbs/slide059.jpg" data-full="slides/slide059.jpg" alt="作品集第 59 页" loading="lazy" />
-          </div>
-          <div class="work-info">
-            <h3>第 59 页</h3>
-            <p>移动端 · WEB端 · C4D创意 · 插画 · 其他</p>
-          </div>
-        </article>
-
-        <article class="work-card">
-          <div class="work-thumb">
-            <img src="slides/thumbs/slide060.jpg" data-full="slides/slide060.jpg" alt="作品集第 60 页" loading="lazy" />
-          </div>
-          <div class="work-info">
-            <h3>第 60 页</h3>
-            <p>移动端 · WEB端 · C4D创意 · 插画 · 其他</p>
-          </div>
-        </article>
-
-        <article class="work-card">
-          <div class="work-thumb">
-            <img src="slides/thumbs/slide061.jpg" data-full="slides/slide061.jpg" alt="作品集第 61 页" loading="lazy" />
-          </div>
-          <div class="work-info">
-            <h3>第 61 页</h3>
-            <p>移动端 · WEB端 · C4D创意 · 插画 · 其他</p>
-          </div>
-        </article>
-
-        <article class="work-card">
-          <div class="work-thumb">
-            <img src="slides/thumbs/slide062.jpg" data-full="slides/slide062.jpg" alt="作品集第 62 页" loading="lazy" />
-          </div>
-          <div class="work-info">
-            <h3>第 62 页</h3>
-            <p>移动端 · WEB端 · C4D创意 · 插画 · 其他</p>
-          </div>
-        </article>
-
-        <article class="work-card">
-          <div class="work-thumb">
-            <img src="slides/thumbs/slide063.jpg" data-full="slides/slide063.jpg" alt="作品集第 63 页" loading="lazy" />
-          </div>
-          <div class="work-info">
-            <h3>第 63 页</h3>
-            <p>移动端 · WEB端 · C4D创意 · 插画 · 其他</p>
-          </div>
-        </article>
-
-        <article class="work-card">
-          <div class="work-thumb">
-            <img src="slides/thumbs/slide064.jpg" data-full="slides/slide064.jpg" alt="作品集第 64 页" loading="lazy" />
-          </div>
-          <div class="work-info">
-            <h3>第 64 页</h3>
-            <p>移动端 · WEB端 · C4D创意 · 插画 · 其他</p>
-          </div>
-        </article>
-
-        <article class="work-card">
-          <div class="work-thumb">
-            <img src="slides/thumbs/slide065.jpg" data-full="slides/slide065.jpg" alt="作品集第 65 页" loading="lazy" />
-          </div>
-          <div class="work-info">
-            <h3>第 65 页</h3>
-            <p>移动端 · WEB端 · C4D创意 · 插画 · 其他</p>
-          </div>
-        </article>
-
-        <article class="work-card">
-          <div class="work-thumb">
-            <img src="slides/thumbs/slide066.jpg" data-full="slides/slide066.jpg" alt="作品集第 66 页" loading="lazy" />
-          </div>
-          <div class="work-info">
-            <h3>第 66 页</h3>
-            <p>移动端 · WEB端 · C4D创意 · 插画 · 其他</p>
-          </div>
-        </article>
-
-        <article class="work-card">
-          <div class="work-thumb">
-            <img src="slides/thumbs/slide067.jpg" data-full="slides/slide067.jpg" alt="作品集第 67 页" loading="lazy" />
-          </div>
-          <div class="work-info">
-            <h3>第 67 页</h3>
-            <p>移动端 · WEB端 · C4D创意 · 插画 · 其他</p>
-          </div>
-        </article>
-
-        <article class="work-card">
-          <div class="work-thumb">
-            <img src="slides/thumbs/slide068.jpg" data-full="slides/slide068.jpg" alt="作品集第 68 页" loading="lazy" />
-          </div>
-          <div class="work-info">
-            <h3>第 68 页</h3>
-            <p>移动端 · WEB端 · C4D创意 · 插画 · 其他</p>
-          </div>
-        </article>
-
-        <article class="work-card">
-          <div class="work-thumb">
-            <img src="slides/thumbs/slide069.jpg" data-full="slides/slide069.jpg" alt="作品集第 69 页" loading="lazy" />
-          </div>
-          <div class="work-info">
-            <h3>第 69 页</h3>
-            <p>移动端 · WEB端 · C4D创意 · 插画 · 其他</p>
-          </div>
-        </article>
-
-        <article class="work-card">
-          <div class="work-thumb">
-            <img src="slides/thumbs/slide070.jpg" data-full="slides/slide070.jpg" alt="作品集第 70 页" loading="lazy" />
-          </div>
-          <div class="work-info">
-            <h3>第 70 页</h3>
-            <p>移动端 · WEB端 · C4D创意 · 插画 · 其他</p>
-          </div>
-        </article>
-
-        <article class="work-card">
-          <div class="work-thumb">
-            <img src="slides/thumbs/slide071.jpg" data-full="slides/slide071.jpg" alt="作品集第 71 页" loading="lazy" />
-          </div>
-          <div class="work-info">
-            <h3>第 71 页</h3>
-            <p>移动端 · WEB端 · C4D创意 · 插画 · 其他</p>
-          </div>
-        </article>
-
-        <article class="work-card">
-          <div class="work-thumb">
-            <img src="slides/thumbs/slide072.jpg" data-full="slides/slide072.jpg" alt="作品集第 72 页" loading="lazy" />
-          </div>
-          <div class="work-info">
-            <h3>第 72 页</h3>
-            <p>移动端 · WEB端 · C4D创意 · 插画 · 其他</p>
-          </div>
-        </article>
-
-        <article class="work-card">
-          <div class="work-thumb">
-            <img src="slides/thumbs/slide073.jpg" data-full="slides/slide073.jpg" alt="作品集第 73 页" loading="lazy" />
-          </div>
-          <div class="work-info">
-            <h3>第 73 页</h3>
-            <p>移动端 · WEB端 · C4D创意 · 插画 · 其他</p>
-          </div>
-        </article>
-
-        <article class="work-card">
-          <div class="work-thumb">
-            <img src="slides/thumbs/slide074.jpg" data-full="slides/slide074.jpg" alt="作品集第 74 页" loading="lazy" />
-          </div>
-          <div class="work-info">
-            <h3>第 74 页</h3>
-            <p>移动端 · WEB端 · C4D创意 · 插画 · 其他</p>
-          </div>
-        </article>
-
-        <article class="work-card">
-          <div class="work-thumb">
-            <img src="slides/thumbs/slide075.jpg" data-full="slides/slide075.jpg" alt="作品集第 75 页" loading="lazy" />
-          </div>
-          <div class="work-info">
-            <h3>第 75 页</h3>
-            <p>移动端 · WEB端 · C4D创意 · 插画 · 其他</p>
-          </div>
-        </article>
-
-        <article class="work-card">
-          <div class="work-thumb">
-            <img src="slides/thumbs/slide076.jpg" data-full="slides/slide076.jpg" alt="作品集第 76 页" loading="lazy" />
-          </div>
-          <div class="work-info">
-            <h3>第 76 页</h3>
-            <p>移动端 · WEB端 · C4D创意 · 插画 · 其他</p>
-          </div>
-        </article>
-
-        <article class="work-card">
-          <div class="work-thumb">
-            <img src="slides/thumbs/slide077.jpg" data-full="slides/slide077.jpg" alt="作品集第 77 页" loading="lazy" />
-          </div>
-          <div class="work-info">
-            <h3>第 77 页</h3>
-            <p>移动端 · WEB端 · C4D创意 · 插画 · 其他</p>
-          </div>
-        </article>
-
-        <article class="work-card">
-          <div class="work-thumb">
-            <img src="slides/thumbs/slide078.jpg" data-full="slides/slide078.jpg" alt="作品集第 78 页" loading="lazy" />
-          </div>
-          <div class="work-info">
-            <h3>第 78 页</h3>
-            <p>移动端 · WEB端 · C4D创意 · 插画 · 其他</p>
-          </div>
-        </article>
-
-        <article class="work-card">
-          <div class="work-thumb">
-            <img src="slides/thumbs/slide079.jpg" data-full="slides/slide079.jpg" alt="作品集第 79 页" loading="lazy" />
-          </div>
-          <div class="work-info">
-            <h3>第 79 页</h3>
-            <p>移动端 · WEB端 · C4D创意 · 插画 · 其他</p>
-          </div>
-        </article>
-
-        <article class="work-card">
-          <div class="work-thumb">
-            <img src="slides/thumbs/slide080.jpg" data-full="slides/slide080.jpg" alt="作品集第 80 页" loading="lazy" />
-          </div>
-          <div class="work-info">
-            <h3>第 80 页</h3>
-            <p>移动端 · WEB端 · C4D创意 · 插画 · 其他</p>
-          </div>
-        </article>
-
-        <article class="work-card">
-          <div class="work-thumb">
-            <img src="slides/thumbs/slide081.jpg" data-full="slides/slide081.jpg" alt="作品集第 81 页" loading="lazy" />
-          </div>
-          <div class="work-info">
-            <h3>第 81 页</h3>
-            <p>移动端 · WEB端 · C4D创意 · 插画 · 其他</p>
-          </div>
-        </article>
-
-        <article class="work-card">
-          <div class="work-thumb">
-            <img src="slides/thumbs/slide082.jpg" data-full="slides/slide082.jpg" alt="作品集第 82 页" loading="lazy" />
-          </div>
-          <div class="work-info">
-            <h3>第 82 页</h3>
-            <p>移动端 · WEB端 · C4D创意 · 插画 · 其他</p>
-          </div>
-        </article>
-
-        <article class="work-card">
-          <div class="work-thumb">
-            <img src="slides/thumbs/slide083.jpg" data-full="slides/slide083.jpg" alt="作品集第 83 页" loading="lazy" />
-          </div>
-          <div class="work-info">
-            <h3>第 83 页</h3>
-            <p>移动端 · WEB端 · C4D创意 · 插画 · 其他</p>
-          </div>
-        </article>
-
-        <article class="work-card">
-          <div class="work-thumb">
-            <img src="slides/thumbs/slide084.jpg" data-full="slides/slide084.jpg" alt="作品集第 84 页" loading="lazy" />
-          </div>
-          <div class="work-info">
-            <h3>第 84 页</h3>
-            <p>移动端 · WEB端 · C4D创意 · 插画 · 其他</p>
-          </div>
-        </article>
-
-        <article class="work-card">
-          <div class="work-thumb">
-            <img src="slides/thumbs/slide085.jpg" data-full="slides/slide085.jpg" alt="作品集第 85 页" loading="lazy" />
-          </div>
-          <div class="work-info">
-            <h3>第 85 页</h3>
-            <p>移动端 · WEB端 · C4D创意 · 插画 · 其他</p>
-          </div>
-        </article>
-
-        <article class="work-card">
-          <div class="work-thumb">
-            <img src="slides/thumbs/slide086.jpg" data-full="slides/slide086.jpg" alt="作品集第 86 页" loading="lazy" />
-          </div>
-          <div class="work-info">
-            <h3>第 86 页</h3>
-            <p>移动端 · WEB端 · C4D创意 · 插画 · 其他</p>
-          </div>
-        </article>
-
-        <article class="work-card">
-          <div class="work-thumb">
-            <img src="slides/thumbs/slide087.jpg" data-full="slides/slide087.jpg" alt="作品集第 87 页" loading="lazy" />
-          </div>
-          <div class="work-info">
-            <h3>第 87 页</h3>
-            <p>移动端 · WEB端 · C4D创意 · 插画 · 其他</p>
-          </div>
-        </article>
-
-        <article class="work-card">
-          <div class="work-thumb">
-            <img src="slides/thumbs/slide088.jpg" data-full="slides/slide088.jpg" alt="作品集第 88 页" loading="lazy" />
-          </div>
-          <div class="work-info">
-            <h3>第 88 页</h3>
-            <p>移动端 · WEB端 · C4D创意 · 插画 · 其他</p>
-          </div>
-        </article>
-
-        <article class="work-card">
-          <div class="work-thumb">
-            <img src="slides/thumbs/slide089.jpg" data-full="slides/slide089.jpg" alt="作品集第 89 页" loading="lazy" />
-          </div>
-          <div class="work-info">
-            <h3>第 89 页</h3>
-            <p>移动端 · WEB端 · C4D创意 · 插画 · 其他</p>
-          </div>
-        </article>
-
-        <article class="work-card">
-          <div class="work-thumb">
-            <img src="slides/thumbs/slide090.jpg" data-full="slides/slide090.jpg" alt="作品集第 90 页" loading="lazy" />
-          </div>
-          <div class="work-info">
-            <h3>第 90 页</h3>
-            <p>移动端 · WEB端 · C4D创意 · 插画 · 其他</p>
-          </div>
-        </article>
-
-        <article class="work-card">
-          <div class="work-thumb">
-            <img src="slides/thumbs/slide091.jpg" data-full="slides/slide091.jpg" alt="作品集第 91 页" loading="lazy" />
-          </div>
-          <div class="work-info">
-            <h3>第 91 页</h3>
-            <p>移动端 · WEB端 · C4D创意 · 插画 · 其他</p>
-          </div>
-        </article>
-
-        <article class="work-card">
-          <div class="work-thumb">
-            <img src="slides/thumbs/slide092.jpg" data-full="slides/slide092.jpg" alt="作品集第 92 页" loading="lazy" />
-          </div>
-          <div class="work-info">
-            <h3>第 92 页</h3>
-            <p>移动端 · WEB端 · C4D创意 · 插画 · 其他</p>
-          </div>
-        </article>
-
-        <article class="work-card">
-          <div class="work-thumb">
-            <img src="slides/thumbs/slide093.jpg" data-full="slides/slide093.jpg" alt="作品集第 93 页" loading="lazy" />
-          </div>
-          <div class="work-info">
-            <h3>第 93 页</h3>
-            <p>移动端 · WEB端 · C4D创意 · 插画 · 其他</p>
-          </div>
-        </article>
-
-        <article class="work-card">
-          <div class="work-thumb">
-            <img src="slides/thumbs/slide094.jpg" data-full="slides/slide094.jpg" alt="作品集第 94 页" loading="lazy" />
-          </div>
-          <div class="work-info">
-            <h3>第 94 页</h3>
-            <p>移动端 · WEB端 · C4D创意 · 插画 · 其他</p>
-          </div>
-        </article>
-
-        <article class="work-card">
-          <div class="work-thumb">
-            <img src="slides/thumbs/slide095.jpg" data-full="slides/slide095.jpg" alt="作品集第 95 页" loading="lazy" />
-          </div>
-          <div class="work-info">
-            <h3>第 95 页</h3>
-            <p>移动端 · WEB端 · C4D创意 · 插画 · 其他</p>
-          </div>
-        </article>
-
-      </div>
-    </div>
-  </section>
-
-  <footer class="footer">
-    <div class="container">
-      <p>© 2026 江阳 · 用心做设计</p>
-    </div>
-  </footer>
-
-  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="作品大图查看">
-    <div class="lightbox-backdrop" data-close></div>
-    <button class="lightbox-close" data-close aria-label="关闭">×</button>
-    <button class="lightbox-nav lightbox-prev" aria-label="上一张">‹</button>
-    <figure class="lightbox-figure">
-      <img class="lightbox-img" src="" alt="" />
-      <figcaption class="lightbox-caption"></figcaption>
-    </figure>
-    <button class="lightbox-nav lightbox-next" aria-label="下一张">›</button>
-    <div class="lightbox-counter"></div>
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a href="index.html" class="logo">江阳<span>.</span>Portfolio</a>
+    <nav class="nav-links">
+      <a href="index.html">首页</a>
+      <a href="index.html#works">精选</a>
+      <a href="index.html#about">关于</a>
+      <a href="index.html#contact">联系</a>
+    </nav>
   </div>
+</header>
 
-  <script src="lightbox.js"></script>
+<section class="gallery-head">
+  <div class="wrap">
+    <a href="index.html" class="gallery-back">← 返回首页</a>
+    <h1 class="gallery-title">早期完整作品集</h1>
+    <p class="gallery-sub">共 95 页 · 涵盖移动端、WEB 端、C4D 创意、插画与其他设计</p>
+    <p class="gallery-tip">点击任意图片可全屏查看大图，支持左右切换</p>
+  </div>
+</section>
+
+<main class="feed">
+
+    <figure class="feed-item">
+      <div class="feed-img"><img src="slides/slide001.jpg" data-full="slides/slide001.jpg" alt="早期完整作品集 第 1 页" loading="lazy" /></div>
+      <figcaption>第 001 页</figcaption>
+    </figure>
+
+    <figure class="feed-item">
+      <div class="feed-img"><img src="slides/slide002.jpg" data-full="slides/slide002.jpg" alt="早期完整作品集 第 2 页" loading="lazy" /></div>
+      <figcaption>第 002 页</figcaption>
+    </figure>
+
+    <figure class="feed-item">
+      <div class="feed-img"><img src="slides/slide003.jpg" data-full="slides/slide003.jpg" alt="早期完整作品集 第 3 页" loading="lazy" /></div>
+      <figcaption>第 003 页</figcaption>
+    </figure>
+
+    <figure class="feed-item">
+      <div class="feed-img"><img src="slides/slide004.jpg" data-full="slides/slide004.jpg" alt="早期完整作品集 第 4 页" loading="lazy" /></div>
+      <figcaption>第 004 页</figcaption>
+    </figure>
+
+    <figure class="feed-item">
+      <div class="feed-img"><img src="slides/slide005.jpg" data-full="slides/slide005.jpg" alt="早期完整作品集 第 5 页" loading="lazy" /></div>
+      <figcaption>第 005 页</figcaption>
+    </figure>
+
+    <figure class="feed-item">
+      <div class="feed-img"><img src="slides/slide006.jpg" data-full="slides/slide006.jpg" alt="早期完整作品集 第 6 页" loading="lazy" /></div>
+      <figcaption>第 006 页</figcaption>
+    </figure>
+
+    <figure class="feed-item">
+      <div class="feed-img"><img src="slides/slide007.jpg" data-full="slides/slide007.jpg" alt="早期完整作品集 第 7 页" loading="lazy" /></div>
+      <figcaption>第 007 页</figcaption>
+    </figure>
+
+    <figure class="feed-item">
+      <div class="feed-img"><img src="slides/slide008.jpg" data-full="slides/slide008.jpg" alt="早期完整作品集 第 8 页" loading="lazy" /></div>
+      <figcaption>第 008 页</figcaption>
+    </figure>
+
+    <figure class="feed-item">
+      <div class="feed-img"><img src="slides/slide009.jpg" data-full="slides/slide009.jpg" alt="早期完整作品集 第 9 页" loading="lazy" /></div>
+      <figcaption>第 009 页</figcaption>
+    </figure>
+
+    <figure class="feed-item">
+      <div class="feed-img"><img src="slides/slide010.jpg" data-full="slides/slide010.jpg" alt="早期完整作品集 第 10 页" loading="lazy" /></div>
+      <figcaption>第 010 页</figcaption>
+    </figure>
+
+    <figure class="feed-item">
+      <div class="feed-img"><img src="slides/slide011.jpg" data-full="slides/slide011.jpg" alt="早期完整作品集 第 11 页" loading="lazy" /></div>
+      <figcaption>第 011 页</figcaption>
+    </figure>
+
+    <figure class="feed-item">
+      <div class="feed-img"><img src="slides/slide012.jpg" data-full="slides/slide012.jpg" alt="早期完整作品集 第 12 页" loading="lazy" /></div>
+      <figcaption>第 012 页</figcaption>
+    </figure>
+
+    <figure class="feed-item">
+      <div class="feed-img"><img src="slides/slide013.jpg" data-full="slides/slide013.jpg" alt="早期完整作品集 第 13 页" loading="lazy" /></div>
+      <figcaption>第 013 页</figcaption>
+    </figure>
+
+    <figure class="feed-item">
+      <div class="feed-img"><img src="slides/slide014.jpg" data-full="slides/slide014.jpg" alt="早期完整作品集 第 14 页" loading="lazy" /></div>
+      <figcaption>第 014 页</figcaption>
+    </figure>
+
+    <figure class="feed-item">
+      <div class="feed-img"><img src="slides/slide015.jpg" data-full="slides/slide015.jpg" alt="早期完整作品集 第 15 页" loading="lazy" /></div>
+      <figcaption>第 015 页</figcaption>
+    </figure>
+
+    <figure class="feed-item">
+      <div class="feed-img"><img src="slides/slide016.jpg" data-full="slides/slide016.jpg" alt="早期完整作品集 第 16 页" loading="lazy" /></div>
+      <figcaption>第 016 页</figcaption>
+    </figure>
+
+    <figure class="feed-item">
+      <div class="feed-img"><img src="slides/slide017.jpg" data-full="slides/slide017.jpg" alt="早期完整作品集 第 17 页" loading="lazy" /></div>
+      <figcaption>第 017 页</figcaption>
+    </figure>
+
+    <figure class="feed-item">
+      <div class="feed-img"><img src="slides/slide018.jpg" data-full="slides/slide018.jpg" alt="早期完整作品集 第 18 页" loading="lazy" /></div>
+      <figcaption>第 018 页</figcaption>
+    </figure>
+
+    <figure class="feed-item">
+      <div class="feed-img"><img src="slides/slide019.jpg" data-full="slides/slide019.jpg" alt="早期完整作品集 第 19 页" loading="lazy" /></div>
+      <figcaption>第 019 页</figcaption>
+    </figure>
+
+    <figure class="feed-item">
+      <div class="feed-img"><img src="slides/slide020.jpg" data-full="slides/slide020.jpg" alt="早期完整作品集 第 20 页" loading="lazy" /></div>
+      <figcaption>第 020 页</figcaption>
+    </figure>
+
+    <figure class="feed-item">
+      <div class="feed-img"><img src="slides/slide021.jpg" data-full="slides/slide021.jpg" alt="早期完整作品集 第 21 页" loading="lazy" /></div>
+      <figcaption>第 021 页</figcaption>
+    </figure>
+
+    <figure class="feed-item">
+      <div class="feed-img"><img src="slides/slide022.jpg" data-full="slides/slide022.jpg" alt="早期完整作品集 第 22 页" loading="lazy" /></div>
+      <figcaption>第 022 页</figcaption>
+    </figure>
+
+    <figure class="feed-item">
+      <div class="feed-img"><img src="slides/slide023.jpg" data-full="slides/slide023.jpg" alt="早期完整作品集 第 23 页" loading="lazy" /></div>
+      <figcaption>第 023 页</figcaption>
+    </figure>
+
+    <figure class="feed-item">
+      <div class="feed-img"><img src="slides/slide024.jpg" data-full="slides/slide024.jpg" alt="早期完整作品集 第 24 页" loading="lazy" /></div>
+      <figcaption>第 024 页</figcaption>
+    </figure>
+
+    <figure class="feed-item">
+      <div class="feed-img"><img src="slides/slide025.jpg" data-full="slides/slide025.jpg" alt="早期完整作品集 第 25 页" loading="lazy" /></div>
+      <figcaption>第 025 页</figcaption>
+    </figure>
+
+    <figure class="feed-item">
+      <div class="feed-img"><img src="slides/slide026.jpg" data-full="slides/slide026.jpg" alt="早期完整作品集 第 26 页" loading="lazy" /></div>
+      <figcaption>第 026 页</figcaption>
+    </figure>
+
+    <figure class="feed-item">
+      <div class="feed-img"><img src="slides/slide027.jpg" data-full="slides/slide027.jpg" alt="早期完整作品集 第 27 页" loading="lazy" /></div>
+      <figcaption>第 027 页</figcaption>
+    </figure>
+
+    <figure class="feed-item">
+      <div class="feed-img"><img src="slides/slide028.jpg" data-full="slides/slide028.jpg" alt="早期完整作品集 第 28 页" loading="lazy" /></div>
+      <figcaption>第 028 页</figcaption>
+    </figure>
+
+    <figure class="feed-item">
+      <div class="feed-img"><img src="slides/slide029.jpg" data-full="slides/slide029.jpg" alt="早期完整作品集 第 29 页" loading="lazy" /></div>
+      <figcaption>第 029 页</figcaption>
+    </figure>
+
+    <figure class="feed-item">
+      <div class="feed-img"><img src="slides/slide030.jpg" data-full="slides/slide030.jpg" alt="早期完整作品集 第 30 页" loading="lazy" /></div>
+      <figcaption>第 030 页</figcaption>
+    </figure>
+
+    <figure class="feed-item">
+      <div class="feed-img"><img src="slides/slide031.jpg" data-full="slides/slide031.jpg" alt="早期完整作品集 第 31 页" loading="lazy" /></div>
+      <figcaption>第 031 页</figcaption>
+    </figure>
+
+    <figure class="feed-item">
+      <div class="feed-img"><img src="slides/slide032.jpg" data-full="slides/slide032.jpg" alt="早期完整作品集 第 32 页" loading="lazy" /></div>
+      <figcaption>第 032 页</figcaption>
+    </figure>
+
+    <figure class="feed-item">
+      <div class="feed-img"><img src="slides/slide033.jpg" data-full="slides/slide033.jpg" alt="早期完整作品集 第 33 页" loading="lazy" /></div>
+      <figcaption>第 033 页</figcaption>
+    </figure>
+
+    <figure class="feed-item">
+      <div class="feed-img"><img src="slides/slide034.jpg" data-full="slides/slide034.jpg" alt="早期完整作品集 第 34 页" loading="lazy" /></div>
+      <figcaption>第 034 页</figcaption>
+    </figure>
+
+    <figure class="feed-item">
+      <div class="feed-img"><img src="slides/slide035.jpg" data-full="slides/slide035.jpg" alt="早期完整作品集 第 35 页" loading="lazy" /></div>
+      <figcaption>第 035 页</figcaption>
+    </figure>
+
+    <figure class="feed-item">
+      <div class="feed-img"><img src="slides/slide036.jpg" data-full="slides/slide036.jpg" alt="早期完整作品集 第 36 页" loading="lazy" /></div>
+      <figcaption>第 036 页</figcaption>
+    </figure>
+
+    <figure class="feed-item">
+      <div class="feed-img"><img src="slides/slide037.jpg" data-full="slides/slide037.jpg" alt="早期完整作品集 第 37 页" loading="lazy" /></div>
+      <figcaption>第 037 页</figcaption>
+    </figure>
+
+    <figure class="feed-item">
+      <div class="feed-img"><img src="slides/slide038.jpg" data-full="slides/slide038.jpg" alt="早期完整作品集 第 38 页" loading="lazy" /></div>
+      <figcaption>第 038 页</figcaption>
+    </figure>
+
+    <figure class="feed-item">
+      <div class="feed-img"><img src="slides/slide039.jpg" data-full="slides/slide039.jpg" alt="早期完整作品集 第 39 页" loading="lazy" /></div>
+      <figcaption>第 039 页</figcaption>
+    </figure>
+
+    <figure class="feed-item">
+      <div class="feed-img"><img src="slides/slide040.jpg" data-full="slides/slide040.jpg" alt="早期完整作品集 第 40 页" loading="lazy" /></div>
+      <figcaption>第 040 页</figcaption>
+    </figure>
+
+    <figure class="feed-item">
+      <div class="feed-img"><img src="slides/slide041.jpg" data-full="slides/slide041.jpg" alt="早期完整作品集 第 41 页" loading="lazy" /></div>
+      <figcaption>第 041 页</figcaption>
+    </figure>
+
+    <figure class="feed-item">
+      <div class="feed-img"><img src="slides/slide042.jpg" data-full="slides/slide042.jpg" alt="早期完整作品集 第 42 页" loading="lazy" /></div>
+      <figcaption>第 042 页</figcaption>
+    </figure>
+
+    <figure class="feed-item">
+      <div class="feed-img"><img src="slides/slide043.jpg" data-full="slides/slide043.jpg" alt="早期完整作品集 第 43 页" loading="lazy" /></div>
+      <figcaption>第 043 页</figcaption>
+    </figure>
+
+    <figure class="feed-item">
+      <div class="feed-img"><img src="slides/slide044.jpg" data-full="slides/slide044.jpg" alt="早期完整作品集 第 44 页" loading="lazy" /></div>
+      <figcaption>第 044 页</figcaption>
+    </figure>
+
+    <figure class="feed-item">
+      <div class="feed-img"><img src="slides/slide045.jpg" data-full="slides/slide045.jpg" alt="早期完整作品集 第 45 页" loading="lazy" /></div>
+      <figcaption>第 045 页</figcaption>
+    </figure>
+
+    <figure class="feed-item">
+      <div class="feed-img"><img src="slides/slide046.jpg" data-full="slides/slide046.jpg" alt="早期完整作品集 第 46 页" loading="lazy" /></div>
+      <figcaption>第 046 页</figcaption>
+    </figure>
+
+    <figure class="feed-item">
+      <div class="feed-img"><img src="slides/slide047.jpg" data-full="slides/slide047.jpg" alt="早期完整作品集 第 47 页" loading="lazy" /></div>
+      <figcaption>第 047 页</figcaption>
+    </figure>
+
+    <figure class="feed-item">
+      <div class="feed-img"><img src="slides/slide048.jpg" data-full="slides/slide048.jpg" alt="早期完整作品集 第 48 页" loading="lazy" /></div>
+      <figcaption>第 048 页</figcaption>
+    </figure>
+
+    <figure class="feed-item">
+      <div class="feed-img"><img src="slides/slide049.jpg" data-full="slides/slide049.jpg" alt="早期完整作品集 第 49 页" loading="lazy" /></div>
+      <figcaption>第 049 页</figcaption>
+    </figure>
+
+    <figure class="feed-item">
+      <div class="feed-img"><img src="slides/slide050.jpg" data-full="slides/slide050.jpg" alt="早期完整作品集 第 50 页" loading="lazy" /></div>
+      <figcaption>第 050 页</figcaption>
+    </figure>
+
+    <figure class="feed-item">
+      <div class="feed-img"><img src="slides/slide051.jpg" data-full="slides/slide051.jpg" alt="早期完整作品集 第 51 页" loading="lazy" /></div>
+      <figcaption>第 051 页</figcaption>
+    </figure>
+
+    <figure class="feed-item">
+      <div class="feed-img"><img src="slides/slide052.jpg" data-full="slides/slide052.jpg" alt="早期完整作品集 第 52 页" loading="lazy" /></div>
+      <figcaption>第 052 页</figcaption>
+    </figure>
+
+    <figure class="feed-item">
+      <div class="feed-img"><img src="slides/slide053.jpg" data-full="slides/slide053.jpg" alt="早期完整作品集 第 53 页" loading="lazy" /></div>
+      <figcaption>第 053 页</figcaption>
+    </figure>
+
+    <figure class="feed-item">
+      <div class="feed-img"><img src="slides/slide054.jpg" data-full="slides/slide054.jpg" alt="早期完整作品集 第 54 页" loading="lazy" /></div>
+      <figcaption>第 054 页</figcaption>
+    </figure>
+
+    <figure class="feed-item">
+      <div class="feed-img"><img src="slides/slide055.jpg" data-full="slides/slide055.jpg" alt="早期完整作品集 第 55 页" loading="lazy" /></div>
+      <figcaption>第 055 页</figcaption>
+    </figure>
+
+    <figure class="feed-item">
+      <div class="feed-img"><img src="slides/slide056.jpg" data-full="slides/slide056.jpg" alt="早期完整作品集 第 56 页" loading="lazy" /></div>
+      <figcaption>第 056 页</figcaption>
+    </figure>
+
+    <figure class="feed-item">
+      <div class="feed-img"><img src="slides/slide057.jpg" data-full="slides/slide057.jpg" alt="早期完整作品集 第 57 页" loading="lazy" /></div>
+      <figcaption>第 057 页</figcaption>
+    </figure>
+
+    <figure class="feed-item">
+      <div class="feed-img"><img src="slides/slide058.jpg" data-full="slides/slide058.jpg" alt="早期完整作品集 第 58 页" loading="lazy" /></div>
+      <figcaption>第 058 页</figcaption>
+    </figure>
+
+    <figure class="feed-item">
+      <div class="feed-img"><img src="slides/slide059.jpg" data-full="slides/slide059.jpg" alt="早期完整作品集 第 59 页" loading="lazy" /></div>
+      <figcaption>第 059 页</figcaption>
+    </figure>
+
+    <figure class="feed-item">
+      <div class="feed-img"><img src="slides/slide060.jpg" data-full="slides/slide060.jpg" alt="早期完整作品集 第 60 页" loading="lazy" /></div>
+      <figcaption>第 060 页</figcaption>
+    </figure>
+
+    <figure class="feed-item">
+      <div class="feed-img"><img src="slides/slide061.jpg" data-full="slides/slide061.jpg" alt="早期完整作品集 第 61 页" loading="lazy" /></div>
+      <figcaption>第 061 页</figcaption>
+    </figure>
+
+    <figure class="feed-item">
+      <div class="feed-img"><img src="slides/slide062.jpg" data-full="slides/slide062.jpg" alt="早期完整作品集 第 62 页" loading="lazy" /></div>
+      <figcaption>第 062 页</figcaption>
+    </figure>
+
+    <figure class="feed-item">
+      <div class="feed-img"><img src="slides/slide063.jpg" data-full="slides/slide063.jpg" alt="早期完整作品集 第 63 页" loading="lazy" /></div>
+      <figcaption>第 063 页</figcaption>
+    </figure>
+
+    <figure class="feed-item">
+      <div class="feed-img"><img src="slides/slide064.jpg" data-full="slides/slide064.jpg" alt="早期完整作品集 第 64 页" loading="lazy" /></div>
+      <figcaption>第 064 页</figcaption>
+    </figure>
+
+    <figure class="feed-item">
+      <div class="feed-img"><img src="slides/slide065.jpg" data-full="slides/slide065.jpg" alt="早期完整作品集 第 65 页" loading="lazy" /></div>
+      <figcaption>第 065 页</figcaption>
+    </figure>
+
+    <figure class="feed-item">
+      <div class="feed-img"><img src="slides/slide066.jpg" data-full="slides/slide066.jpg" alt="早期完整作品集 第 66 页" loading="lazy" /></div>
+      <figcaption>第 066 页</figcaption>
+    </figure>
+
+    <figure class="feed-item">
+      <div class="feed-img"><img src="slides/slide067.jpg" data-full="slides/slide067.jpg" alt="早期完整作品集 第 67 页" loading="lazy" /></div>
+      <figcaption>第 067 页</figcaption>
+    </figure>
+
+    <figure class="feed-item">
+      <div class="feed-img"><img src="slides/slide068.jpg" data-full="slides/slide068.jpg" alt="早期完整作品集 第 68 页" loading="lazy" /></div>
+      <figcaption>第 068 页</figcaption>
+    </figure>
+
+    <figure class="feed-item">
+      <div class="feed-img"><img src="slides/slide069.jpg" data-full="slides/slide069.jpg" alt="早期完整作品集 第 69 页" loading="lazy" /></div>
+      <figcaption>第 069 页</figcaption>
+    </figure>
+
+    <figure class="feed-item">
+      <div class="feed-img"><img src="slides/slide070.jpg" data-full="slides/slide070.jpg" alt="早期完整作品集 第 70 页" loading="lazy" /></div>
+      <figcaption>第 070 页</figcaption>
+    </figure>
+
+    <figure class="feed-item">
+      <div class="feed-img"><img src="slides/slide071.jpg" data-full="slides/slide071.jpg" alt="早期完整作品集 第 71 页" loading="lazy" /></div>
+      <figcaption>第 071 页</figcaption>
+    </figure>
+
+    <figure class="feed-item">
+      <div class="feed-img"><img src="slides/slide072.jpg" data-full="slides/slide072.jpg" alt="早期完整作品集 第 72 页" loading="lazy" /></div>
+      <figcaption>第 072 页</figcaption>
+    </figure>
+
+    <figure class="feed-item">
+      <div class="feed-img"><img src="slides/slide073.jpg" data-full="slides/slide073.jpg" alt="早期完整作品集 第 73 页" loading="lazy" /></div>
+      <figcaption>第 073 页</figcaption>
+    </figure>
+
+    <figure class="feed-item">
+      <div class="feed-img"><img src="slides/slide074.jpg" data-full="slides/slide074.jpg" alt="早期完整作品集 第 74 页" loading="lazy" /></div>
+      <figcaption>第 074 页</figcaption>
+    </figure>
+
+    <figure class="feed-item">
+      <div class="feed-img"><img src="slides/slide075.jpg" data-full="slides/slide075.jpg" alt="早期完整作品集 第 75 页" loading="lazy" /></div>
+      <figcaption>第 075 页</figcaption>
+    </figure>
+
+    <figure class="feed-item">
+      <div class="feed-img"><img src="slides/slide076.jpg" data-full="slides/slide076.jpg" alt="早期完整作品集 第 76 页" loading="lazy" /></div>
+      <figcaption>第 076 页</figcaption>
+    </figure>
+
+    <figure class="feed-item">
+      <div class="feed-img"><img src="slides/slide077.jpg" data-full="slides/slide077.jpg" alt="早期完整作品集 第 77 页" loading="lazy" /></div>
+      <figcaption>第 077 页</figcaption>
+    </figure>
+
+    <figure class="feed-item">
+      <div class="feed-img"><img src="slides/slide078.jpg" data-full="slides/slide078.jpg" alt="早期完整作品集 第 78 页" loading="lazy" /></div>
+      <figcaption>第 078 页</figcaption>
+    </figure>
+
+    <figure class="feed-item">
+      <div class="feed-img"><img src="slides/slide079.jpg" data-full="slides/slide079.jpg" alt="早期完整作品集 第 79 页" loading="lazy" /></div>
+      <figcaption>第 079 页</figcaption>
+    </figure>
+
+    <figure class="feed-item">
+      <div class="feed-img"><img src="slides/slide080.jpg" data-full="slides/slide080.jpg" alt="早期完整作品集 第 80 页" loading="lazy" /></div>
+      <figcaption>第 080 页</figcaption>
+    </figure>
+
+    <figure class="feed-item">
+      <div class="feed-img"><img src="slides/slide081.jpg" data-full="slides/slide081.jpg" alt="早期完整作品集 第 81 页" loading="lazy" /></div>
+      <figcaption>第 081 页</figcaption>
+    </figure>
+
+    <figure class="feed-item">
+      <div class="feed-img"><img src="slides/slide082.jpg" data-full="slides/slide082.jpg" alt="早期完整作品集 第 82 页" loading="lazy" /></div>
+      <figcaption>第 082 页</figcaption>
+    </figure>
+
+    <figure class="feed-item">
+      <div class="feed-img"><img src="slides/slide083.jpg" data-full="slides/slide083.jpg" alt="早期完整作品集 第 83 页" loading="lazy" /></div>
+      <figcaption>第 083 页</figcaption>
+    </figure>
+
+    <figure class="feed-item">
+      <div class="feed-img"><img src="slides/slide084.jpg" data-full="slides/slide084.jpg" alt="早期完整作品集 第 84 页" loading="lazy" /></div>
+      <figcaption>第 084 页</figcaption>
+    </figure>
+
+    <figure class="feed-item">
+      <div class="feed-img"><img src="slides/slide085.jpg" data-full="slides/slide085.jpg" alt="早期完整作品集 第 85 页" loading="lazy" /></div>
+      <figcaption>第 085 页</figcaption>
+    </figure>
+
+    <figure class="feed-item">
+      <div class="feed-img"><img src="slides/slide086.jpg" data-full="slides/slide086.jpg" alt="早期完整作品集 第 86 页" loading="lazy" /></div>
+      <figcaption>第 086 页</figcaption>
+    </figure>
+
+    <figure class="feed-item">
+      <div class="feed-img"><img src="slides/slide087.jpg" data-full="slides/slide087.jpg" alt="早期完整作品集 第 87 页" loading="lazy" /></div>
+      <figcaption>第 087 页</figcaption>
+    </figure>
+
+    <figure class="feed-item">
+      <div class="feed-img"><img src="slides/slide088.jpg" data-full="slides/slide088.jpg" alt="早期完整作品集 第 88 页" loading="lazy" /></div>
+      <figcaption>第 088 页</figcaption>
+    </figure>
+
+    <figure class="feed-item">
+      <div class="feed-img"><img src="slides/slide089.jpg" data-full="slides/slide089.jpg" alt="早期完整作品集 第 89 页" loading="lazy" /></div>
+      <figcaption>第 089 页</figcaption>
+    </figure>
+
+    <figure class="feed-item">
+      <div class="feed-img"><img src="slides/slide090.jpg" data-full="slides/slide090.jpg" alt="早期完整作品集 第 90 页" loading="lazy" /></div>
+      <figcaption>第 090 页</figcaption>
+    </figure>
+
+    <figure class="feed-item">
+      <div class="feed-img"><img src="slides/slide091.jpg" data-full="slides/slide091.jpg" alt="早期完整作品集 第 91 页" loading="lazy" /></div>
+      <figcaption>第 091 页</figcaption>
+    </figure>
+
+    <figure class="feed-item">
+      <div class="feed-img"><img src="slides/slide092.jpg" data-full="slides/slide092.jpg" alt="早期完整作品集 第 92 页" loading="lazy" /></div>
+      <figcaption>第 092 页</figcaption>
+    </figure>
+
+    <figure class="feed-item">
+      <div class="feed-img"><img src="slides/slide093.jpg" data-full="slides/slide093.jpg" alt="早期完整作品集 第 93 页" loading="lazy" /></div>
+      <figcaption>第 093 页</figcaption>
+    </figure>
+
+    <figure class="feed-item">
+      <div class="feed-img"><img src="slides/slide094.jpg" data-full="slides/slide094.jpg" alt="早期完整作品集 第 94 页" loading="lazy" /></div>
+      <figcaption>第 094 页</figcaption>
+    </figure>
+
+    <figure class="feed-item">
+      <div class="feed-img"><img src="slides/slide095.jpg" data-full="slides/slide095.jpg" alt="早期完整作品集 第 95 页" loading="lazy" /></div>
+      <figcaption>第 095 页</figcaption>
+    </figure>
+
+</main>
+
+<footer>
+  <div class="wrap">© 2026 江阳 · 视觉设计师个人作品集</div>
+</footer>
+
+<div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="作品大图查看">
+  <div class="lightbox-backdrop" data-close></div>
+  <button class="lightbox-close" data-close aria-label="关闭">×</button>
+  <button class="lightbox-nav lightbox-prev" aria-label="上一张">‹</button>
+  <figure class="lightbox-figure">
+    <img class="lightbox-img" src="" alt="" />
+    <figcaption class="lightbox-caption"></figcaption>
+  </figure>
+  <button class="lightbox-nav lightbox-next" aria-label="下一张">›</button>
+  <div class="lightbox-counter"></div>
+</div>
+
+<script src="lightbox.js"></script>
 </body>
 </html>

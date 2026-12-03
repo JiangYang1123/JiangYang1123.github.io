@@ -115,6 +115,18 @@ header.nav {
   display: block;
   filter: drop-shadow(0 4px 10px rgba(15, 40, 35, .16));
 }
+/* 异形图标加白色承载卡片，尺寸与方形图标一致（38px） */
+.chip .ic.card img { filter: none; }
+.chip .ic.card {
+  width: 38px; height: 38px;
+  margin: 7px auto;
+  border-radius: 10px;
+  background: #fff;
+  border: 1px solid rgba(14,168,137,.10);
+  box-shadow: 0 6px 18px rgba(15, 40, 35, .14);
+  overflow: hidden;
+}
+.chip .ic.card img { width: 30px; height: 30px; }
 
 /* 中心证件照占位 */
 .hero-me {

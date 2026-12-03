@@ -115,6 +115,8 @@ header.nav {
   display: block;
   filter: drop-shadow(0 4px 10px rgba(15, 40, 35, .16));
 }
+/* SVG 自带留白的图标放大一档，视觉与其他图标一致 */
+.chip .ic img.lg { width: 46px; height: 46px; }
 /* 异形图标加白色承载卡片，尺寸与方形图标一致（38px） */
 .chip .ic.card img { filter: none; }
 .chip .ic.card {

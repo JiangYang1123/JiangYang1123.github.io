@@ -1,0 +1,235 @@
+[
+ {
+  "id": "p1",
+  "cat": "mobile",
+  "title": "远方 DISTANCE",
+  "role": "旅行社交 APP",
+  "period": "2021",
+  "tags": [
+   "移动端 APP",
+   "旅行社交",
+   "引导页",
+   "视觉规范"
+  ],
+  "desc": "旅行社交 APP，围绕商城、目的地推荐、旅行问答、行程周边与个人中心完成移动端界面设计；输出引导页、视觉与图标规范、情感化插画及多端界面展示。",
+  "cover": "ui/p1-cover.jpg",
+  "gallery": [
+   "ui/p1-g1.jpg",
+   "ui/p1-g2.jpg"
+  ]
+ },
+ {
+  "id": "p2",
+  "cat": "mobile",
+  "title": "桔柒",
+  "role": "智能养宠 APP",
+  "period": "界面改版 / 优化",
+  "tags": [
+   "移动端 APP",
+   "宠物社区",
+   "会员中心",
+   "界面改版"
+  ],
+  "desc": "智能养宠必备 APP，一键连接智能宠物产品，随时记录宠物信息、自查疾病，享受更便捷的宠物饲养服务；涵盖首页、社区（关注 / 广场 / 圈子）、消息、我的与会员中心，完成界面改版与优化。",
+  "cover": "ui/p2-cover.jpg",
+  "gallery": [
+   "ui/p2-g1.jpg",
+   "ui/p2-g2.jpg",
+   "ui/p2-g3.jpg",
+   "ui/p2-g4.jpg"
+  ]
+ },
+ {
+  "id": "p3",
+  "cat": "web",
+  "title": "华谦集团 OA 系统",
+  "role": "Dashboard 后台",
+  "period": "UI 设计",
+  "tags": [
+   "Web 后台",
+   "数据看板",
+   "项目管理",
+   "深色模式"
+  ],
+  "desc": "华谦集团后台管理系统（Dashboard），覆盖数据中心、项目管理、用户管理、信息、文件管理与个人中心；从用户体验出发输出交互原型、界面布局与配色规范，并适配深色模式。",
+  "cover": "ui/p3-cover.jpg",
+  "gallery": [
+   "ui/p3-g1.jpg",
+   "ui/p3-g2.jpg",
+   "ui/p3-g3.jpg",
+   "ui/p3-g4.jpg"
+  ]
+ },
+ {
+  "id": "p4",
+  "cat": "web",
+  "title": "卡乐比 CALBEE",
+  "role": "品牌官网改版",
+  "period": "Web 设计",
+  "tags": [
+   "官网设计",
+   "品牌 Web",
+   "专题页",
+   "版式改版"
+  ],
+  "desc": "Calbee 品牌官网 Web 改版，包含首页、内页与活动专题页，围绕品牌食材与产品信息重构版式，保持品牌视觉调性统一。",
+  "cover": "ui/p4-cover.jpg",
+  "gallery": [
+   "ui/p4-g1.jpg",
+   "ui/p4-g2.jpg",
+   "ui/p4-g3.jpg"
+  ]
+ },
+ {
+  "id": "p5",
+  "cat": "web",
+  "title": "电商专题详情页",
+  "role": "活动落地页",
+  "period": "运营视觉",
+  "tags": [
+   "电商专题",
+   "店铺首页",
+   "商品详情",
+   "促销活动"
+  ],
+  "desc": "电商活动专题页与详情落地页设计，涵盖运动品牌奥运主题活动、数码促销等移动端店铺首页与商品详情页。",
+  "cover": "ui/p5-cover.jpg",
+  "gallery": [
+   "ui/p5-g1.jpg",
+   "ui/p5-g2.jpg"
+  ]
+ },
+ {
+  "id": "p6",
+  "cat": "operation",
+  "title": "龙宝 IP 形象",
+  "role": "IP 形象设计",
+  "period": "IP Design",
+  "tags": [
+   "IP 形象",
+   "三视图",
+   "表情延展",
+   "3D 与包装"
+  ],
+  "desc": "原创 IP 形象「龙宝」，包含标准三视图、表情延展、3D 模型、场景渲染与周边包装落地应用。",
+  "cover": "ui/p6-cover.jpg",
+  "gallery": [
+   "ui/p6-g1.jpg",
+   "ui/p6-g2.jpg",
+   "ui/p6-g3.jpg",
+   "ui/p6-g4.jpg"
+  ]
+ },
+ {
+  "id": "p7",
+  "cat": "operation",
+  "title": "H5 运营长图",
+  "role": "营销活动页",
+  "period": "H5 / 长图",
+  "tags": [
+   "H5",
+   "运营活动",
+   "抽奖",
+   "拉新引流"
+  ],
+  "desc": "营销活动 H5 与长图设计，涵盖拉新引流、签到抽奖、瓜分现金等运营玩法页面。",
+  "cover": "ui/p7-cover.jpg",
+  "gallery": [
+   "ui/p7-g1.jpg"
+  ]
+ },
+ {
+  "id": "p8",
+  "cat": "operation",
+  "title": "插画 / 活动海报",
+  "role": "主题插画",
+  "period": "Illustration",
+  "tags": [
+   "主题插画",
+   "运营海报",
+   "毕业季",
+   "节气系列"
+  ],
+  "desc": "主题插画与运营海报系列，包括电竞开黑、手机摄影大片、毕业季与二十四节气等主题。",
+  "cover": "ui/p8-cover.jpg",
+  "gallery": [
+   "ui/p8-g1.jpg",
+   "ui/p8-g2.jpg",
+   "ui/p8-g3.jpg"
+  ]
+ },
+ {
+  "id": "p9",
+  "cat": "others",
+  "title": "LOGO 品牌标识",
+  "role": "标志设计",
+  "period": "Brand Logo",
+  "tags": [
+   "LOGO",
+   "标志释义",
+   "网格规范",
+   "名片应用"
+  ],
+  "desc": "字母 D 品牌标识设计，包含 LOGO 释义、网格制图规范与名片等物料应用展示。",
+  "cover": "ui/p9-cover.jpg",
+  "gallery": [
+   "ui/p9-g1.jpg",
+   "ui/p9-g2.jpg"
+  ]
+ },
+ {
+  "id": "p10",
+  "cat": "others",
+  "title": "海报 / 周边设计",
+  "role": "平面物料",
+  "period": "Poster",
+  "tags": [
+   "主题海报",
+   "招新",
+   "卡通胸针",
+   "周边"
+  ],
+  "desc": "主题海报与周边设计，包含龙年主题、招新海报及卡通形象胸针周边。",
+  "cover": "ui/p10-cover.jpg",
+  "gallery": [
+   "ui/p10-g1.jpg"
+  ]
+ },
+ {
+  "id": "p11",
+  "cat": "others",
+  "title": "C4D 三维场景",
+  "role": "三维视觉",
+  "period": "C4D Scene",
+  "tags": [
+   "C4D",
+   "三维场景",
+   "场景渲染",
+   "氛围视觉"
+  ],
+  "desc": "C4D 三维场景创作，涵盖购物机趣味场景、日式城堡夜景与圣诞主题氛围渲染。",
+  "cover": "ui/p11-cover.jpg",
+  "gallery": [
+   "ui/p11-g1.jpg",
+   "ui/p11-g2.jpg"
+  ]
+ },
+ {
+  "id": "p12",
+  "cat": "others",
+  "title": "电商 Banner 合成",
+  "role": "视觉合成",
+  "period": "Banner",
+  "tags": [
+   "电商 Banner",
+   "场景合成",
+   "护肤 / 饮品 / 国风"
+  ],
+  "desc": "产品电商 Banner 视觉合成，覆盖护肤、饮品、国风产品等场景化主视觉。",
+  "cover": "ui/p12-cover.jpg",
+  "gallery": [
+   "ui/p12-g1.jpg",
+   "ui/p12-g2.jpg"
+  ]
+ }
+]

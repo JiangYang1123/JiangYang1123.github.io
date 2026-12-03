@@ -109,25 +109,12 @@ header.nav {
   justify-content: center;
   width: 100%; height: 100%;
   border-radius: 14px;
-  font-weight: 700;
-  font-size: 15px;
-  letter-spacing: .02em;
-  color: #fff;
-  box-shadow: 0 6px 18px rgba(15, 40, 35, .18);
+  background: #fff;
+  border: 1px solid rgba(14,168,137,.10);
+  box-shadow: 0 6px 18px rgba(15, 40, 35, .14);
   transform: rotate(calc(-1 * var(--a)));
 }
-.ic.ps  { background: #001e36; color: #31a8ff; }
-.ic.ai  { background: #330000; color: #ff9a00; }
-.ic.fg  { background: #fff; color: #a259ff; border: 1.5px solid #e7e2f5; }
-.ic.c4d { background: #1a3faa; font-size: 13px; }
-.ic.pr  { background: #00005b; color: #9999ff; }
-.ic.ae  { background: #1f0040; color: #d3a6ff; }
-.ic.gpt { background: #10a37f; font-size: 13px; }
-.ic.mj  { background: #1f1f1f; }
-.ic.sd  { background: #6200ea; }
-.ic.rw  { background: #101010; color: #b8ffb0; }
-.ic.kl  { background: #0ea889; font-size: 13px; }
-.ic.jm  { background: #ff5f2e; font-size: 13px; }
+.chip .ic img { width: 32px; height: 32px; display: block; }
 
 /* 中心证件照占位 */
 .hero-me {

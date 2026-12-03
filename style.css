@@ -108,13 +108,13 @@ header.nav {
   align-items: center;
   justify-content: center;
   width: 100%; height: 100%;
-  border-radius: 14px;
-  background: #fff;
-  border: 1px solid rgba(14,168,137,.10);
-  box-shadow: 0 6px 18px rgba(15, 40, 35, .14);
   transform: rotate(calc(-1 * var(--a)));
 }
-.chip .ic img { width: 32px; height: 32px; display: block; }
+.chip .ic img {
+  width: 38px; height: 38px;
+  display: block;
+  filter: drop-shadow(0 4px 10px rgba(15, 40, 35, .16));
+}
 
 /* 中心证件照占位 */
 .hero-me {

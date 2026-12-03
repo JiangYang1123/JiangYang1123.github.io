@@ -65,8 +65,105 @@ header.nav {
 .btn-primary { background: var(--accent); color: #fff; }
 .btn-primary:hover { background: var(--accent-dark); }
 .btn-ghost { border-color: var(--line); color: var(--ink); background: #fff; }
-.hero-avatar { border-radius: 22px; overflow: hidden; box-shadow: 0 20px 50px rgba(14,168,137,.15); }
-.hero-avatar img { width: 100%; aspect-ratio: 16/9; object-fit: cover; }
+/* ===== Hero 轨道动画（证件照 + 软件图标环绕） ===== */
+.hero-orbit {
+  position: relative;
+  width: 440px;
+  height: 440px;
+  margin: 0 auto;
+}
+.orbit-ring {
+  position: absolute;
+  top: 50%; left: 50%;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+}
+.ring-1 { width: 300px; height: 300px; border: 1.5px dashed rgba(14,168,137,.35); }
+.ring-2 { width: 430px; height: 430px; border: 1.5px solid rgba(14,168,137,.18); }
+
+.orbit {
+  position: absolute;
+  inset: 0;
+  animation: orbit-spin 28s linear infinite;
+}
+.orbit.o2 { animation-duration: 38s; animation-direction: reverse; }
+@keyframes orbit-spin { to { transform: rotate(360deg); } }
+
+.chip {
+  position: absolute;
+  top: 50%; left: 50%;
+  width: 52px; height: 52px;
+  margin: -26px 0 0 -26px;
+  transform: rotate(var(--a)) translateY(-150px);
+}
+.o2 .chip { transform: rotate(var(--a)) translateY(-215px); }
+.chip .anti {
+  display: block;
+  width: 100%; height: 100%;
+  animation: orbit-spin 28s linear infinite reverse;
+}
+.o2 .chip .anti { animation-duration: 38s; animation-direction: normal; }
+.chip .ic {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%; height: 100%;
+  border-radius: 14px;
+  font-weight: 700;
+  font-size: 15px;
+  letter-spacing: .02em;
+  color: #fff;
+  box-shadow: 0 6px 18px rgba(15, 40, 35, .18);
+  transform: rotate(calc(-1 * var(--a)));
+}
+.ic.ps  { background: #001e36; color: #31a8ff; }
+.ic.ai  { background: #330000; color: #ff9a00; }
+.ic.fg  { background: #fff; color: #a259ff; border: 1.5px solid #e7e2f5; }
+.ic.c4d { background: #1a3faa; font-size: 13px; }
+.ic.pr  { background: #00005b; color: #9999ff; }
+.ic.ae  { background: #1f0040; color: #d3a6ff; }
+.ic.gpt { background: #10a37f; font-size: 13px; }
+.ic.mj  { background: #1f1f1f; }
+.ic.sd  { background: #6200ea; }
+.ic.rw  { background: #101010; color: #b8ffb0; }
+.ic.kl  { background: #0ea889; font-size: 13px; }
+.ic.jm  { background: #ff5f2e; font-size: 13px; }
+
+/* 中心证件照占位 */
+.hero-me {
+  position: absolute;
+  top: 50%; left: 50%;
+  width: 168px; height: 168px;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  border: 2px dashed rgba(14,168,137,.55);
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  color: #b9cfc9;
+  box-shadow: 0 16px 40px rgba(14,168,137,.16);
+}
+.hero-me svg { width: 72px; height: 72px; }
+.hero-me-tip {
+  font-size: 11px;
+  color: #8aa39d;
+  letter-spacing: .05em;
+}
+.hero-me img {
+  width: 100%; height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+@media (max-width: 860px) {
+  .hero-orbit { transform: scale(.78); margin: -40px auto; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .orbit, .chip .anti { animation: none; }
+}
 @media (max-width: 860px) {
   .hero-grid { grid-template-columns: 1fr; }
   .hero h1 { font-size: 30px; }

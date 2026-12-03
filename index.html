@@ -224,13 +224,14 @@
       return '<figure onclick="showDetail(\''+o.id+'\')"><img src="'+o.cover+'" alt="'+esc(o.title)+'">'
            + '<figcaption>'+esc(o.title)+'</figcaption></figure>';
     }).join("");
-    var shots=(p.gallery&&p.gallery.length)?p.gallery:[p.cover];
+    // 图集去重：cover 通常已在 gallery[0]，避免顶部封面与图集首图重复
+    var shots=(p.gallery&&p.gallery.length)?p.gallery.slice():[p.cover];
+    if(shots[0]!==p.cover) shots.unshift(p.cover);
     var galleryHtml=shots.map(function(g,i){
       return '<figure><img class="zoomable" src="'+g+'" data-full="'+g+'" alt="'+esc(p.title)+' 图'+(i+1)+'" data-cap="'+esc(p.title)+'"></figure>';
     }).join("");
     document.getElementById("detailView").innerHTML=
       '<span class="back" onclick="showList()">← 返回作品列表</span>'
-      + '<div class="detail-cover"><img class="zoomable" src="'+p.cover+'" data-full="'+p.cover+'" alt="'+esc(p.title)+'" data-cap="'+esc(p.title)+'"></div>'
       + '<div class="detail-info">'
       + '<div class="item"><b>项目名称</b><span>'+esc(p.title)+'</span></div>'
       + '<div class="item"><b>角色 / 类型</b><span>'+esc(p.role)+'</span></div>'
@@ -238,8 +239,8 @@
       + '<div class="item"><b>能力标签</b><span>'+esc(p.tags.join(" / "))+'</span></div>'
       + '</div>'
       + '<p class="detail-desc">'+esc(p.desc)+'</p>'
-      + '<div class="detail-sub">作品图集（'+shots.length+' 张，点击放大）</div>'
-      + '<div class="detail-gallery detail-shots">'+galleryHtml+'</div>'
+      + '<div class="detail-sub">作品图集（'+shots.length+' 张 · 完整展示，点击放大）</div>'
+      + '<div class="detail-shots">'+galleryHtml+'</div>'
       + '<div class="detail-sub">更多作品</div>'
       + '<div class="detail-gallery">'+rec+'</div>';
     document.getElementById("listView").classList.add("hidden");

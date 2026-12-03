@@ -158,7 +158,7 @@
   var PROJECTS = [
     {id:"u1",cat:"ui",title:"远方 DISTANCE",role:"旅行社交 APP",client:"UI / UX 设计作品",year:"2021",cover:"ui/p1-cover.jpg",tags:["移动端 APP", "旅行社交", "引导页", "视觉规范"],desc:"旅行社交 APP，围绕商城、目的地推荐、旅行问答、行程周边与个人中心完成移动端界面设计；输出引导页、视觉与图标规范、情感化插画及多端界面展示。",gallery:["ui/p1-g1.jpg", "ui/p1-g2.jpg"]},
     {id:"u2",cat:"ui",title:"桔柒",role:"智能养宠 APP",client:"UI / UX 设计作品",year:"界面改版 / 优化",cover:"ui/p2-cover.jpg",tags:["移动端 APP", "宠物社区", "会员中心", "界面改版"],desc:"智能养宠必备 APP，一键连接智能宠物产品，随时记录宠物信息、自查疾病，享受更便捷的宠物饲养服务；涵盖首页、社区（关注 / 广场 / 圈子）、消息、我的与会员中心，完成界面改版与优化。",gallery:["ui/p2-g1.jpg", "ui/p2-g2.jpg", "ui/p2-g3.jpg", "ui/p2-g4.jpg"]},
-    {id:"u3",cat:"ui",title:"华谦集团 OA 系统",role:"Dashboard 后台",client:"UI / UX 设计作品",year:"UI 设计",cover:"ui/p3-cover.jpg",tags:["Web 后台", "数据看板", "项目管理", "深色模式"],desc:"华谦集团后台管理系统（Dashboard），覆盖数据中心、项目管理、用户管理、信息、文件管理与个人中心；从用户体验出发输出交互原型、界面布局与配色规范，并适配深色模式。",gallery:["ui/p3-g1.jpg", "ui/p3-g2.jpg", "ui/p3-g3.jpg", "ui/p3-g4.jpg"]},
+    {id:"u3",cat:"ui",title:"华谦集团 OA 系统",role:"Dashboard 后台",client:"UI / UX 设计作品",year:"UI 设计",cover:"ui/oa-01.jpg",tags:["Web 后台", "数据看板", "项目管理", "深色模式"],desc:"华谦集团后台管理系统（Dashboard），覆盖数据中心、项目管理、用户管理、信息、文件管理与个人中心；从用户体验出发输出交互原型、界面布局与配色规范，并适配深色模式。",gallery:["ui/oa-01.jpg", "ui/oa-02.jpg", "ui/oa-03.jpg", "ui/oa-04.jpg", "ui/oa-05.jpg", "ui/oa-06.jpg", "ui/oa-07.jpg", "ui/oa-08.jpg", "ui/oa-09.jpg", "ui/oa-10.jpg", "ui/oa-11.jpg", "ui/oa-12.jpg", "ui/oa-13.jpg", "ui/oa-14.jpg", "ui/oa-15.jpg", "ui/oa-16.jpg"]},
     {id:"u4",cat:"ui",title:"卡乐比 CALBEE",role:"品牌官网改版",client:"UI / UX 设计作品",year:"Web 设计",cover:"ui/p4-cover.jpg",tags:["官网设计", "品牌 Web", "专题页", "版式改版"],desc:"Calbee 品牌官网 Web 改版，包含首页、内页与活动专题页，围绕品牌食材与产品信息重构版式，保持品牌视觉调性统一。",gallery:["ui/p4-g1.jpg", "ui/p4-g2.jpg", "ui/p4-g3.jpg"]},
     {id:"u5",cat:"ui",title:"电商专题详情页",role:"活动落地页",client:"UI / UX 设计作品",year:"运营视觉",cover:"ui/p5-cover.jpg",tags:["电商专题", "店铺首页", "商品详情", "促销活动"],desc:"电商活动专题页与详情落地页设计，涵盖运动品牌奥运主题活动、数码促销等移动端店铺首页与商品详情页。",gallery:["ui/p5-g1.jpg", "ui/p5-g2.jpg"]},
     {id:"u6",cat:"ui",title:"龙宝 IP 形象",role:"IP 形象设计",client:"UI / UX 设计作品",year:"IP Design",cover:"ui/p6-cover.jpg",tags:["IP 形象", "三视图", "表情延展", "3D 与包装"],desc:"原创 IP 形象「龙宝」，包含标准三视图、表情延展、3D 模型、场景渲染与周边包装落地应用。",gallery:["ui/p6-g1.jpg", "ui/p6-g2.jpg", "ui/p6-g3.jpg", "ui/p6-g4.jpg"]},
@@ -242,7 +242,8 @@
       + '<div class="detail-sub">作品图集（'+shots.length+' 张 · 完整展示，点击放大）</div>'
       + '<div class="detail-shots">'+galleryHtml+'</div>'
       + '<div class="detail-sub">更多作品</div>'
-      + '<div class="detail-gallery">'+rec+'</div>';
+      + '<div class="detail-gallery">'+rec+'</div>'
+      + '<div class="detail-back-row"><span class="back" onclick="showList()">← 返回作品列表</span></div>';
     document.getElementById("listView").classList.add("hidden");
     document.getElementById("detailView").classList.add("active");
     window.scrollTo({top:0,behavior:"smooth"});

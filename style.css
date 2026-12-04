@@ -152,15 +152,19 @@ header.nav {
 }
 
 @media (max-width: 860px) {
-  .hero-grid { grid-template-columns: 1fr; gap: 20px; }
-  .hero h1 { font-size: 32px; }
-  .hero-orbit { --orb: .72; margin: -30px auto; }
+  /* 移动端：照片轨道移到首行右侧（PERSONAL PORTFOLIO 旁），PC 端布局不变 */
+  .hero-grid { display: grid; grid-template-columns: 1fr auto; gap: 12px; align-items: start; }
+  .hero-grid > div:first-child { display: contents; }
+  .hero-grid .sec-tag { grid-column: 1; grid-row: 1; align-self: start; padding-top: 8px; }
+  .hero-grid .hero-orbit { grid-column: 2; grid-row: 1; --orb: .62; margin: -6px -8px 0 0; }
+  .hero-grid h1, .hero-grid p.bio, .hero-grid .tag-row, .hero-grid .btn-row { grid-column: 1 / -1; }
+  .hero h1 { font-size: 32px; margin-top: 0; }
 }
 @media (max-width: 560px) {
-  .hero-orbit { --orb: .58; margin: -20px auto; }
+  .hero-grid .hero-orbit { --orb: .5; margin: -4px -4px 0 0; }
 }
 @media (max-width: 400px) {
-  .hero-orbit { --orb: .48; margin: -12px auto; }
+  .hero-grid .hero-orbit { --orb: .44; }
 }
 @media (prefers-reduced-motion: reduce) {
   .orbit, .chip .anti { animation: none; }
